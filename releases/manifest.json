@@ -1,0 +1,10 @@
+{
+  "type": "appRelease",
+  "platform": "android",
+  "latestVersion": "1.0.0",
+  "latestBuildNumber": 2,
+  "minBuildNumber": 0,
+  "apkSha256": "67b729fba204546e919a0b66e6ec91c664b8408f49927d2a110663d27e4e148f",
+  "releaseNotesEn": "Collection now has sticky headers and totals, contributor search, monthly payment filters and admin corrections with edit history.",
+  "releaseNotesTa": "வசூல் பட்டியலில் நிலையான தலைப்புகள் மற்றும் மொத்தம், பெயர் தேடல், மாதாந்திரக் கட்டண வடிகட்டிகள், நிர்வாகிகளுக்கான திருத்தங்கள் மற்றும் திருத்த வரலாறு சேர்க்கப்பட்டுள்ளன."
+}
