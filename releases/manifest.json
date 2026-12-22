@@ -2,9 +2,9 @@
   "type": "appRelease",
   "platform": "android",
   "latestVersion": "1.0.0",
-  "latestBuildNumber": 3,
+  "latestBuildNumber": 4,
   "minBuildNumber": 0,
-  "apkSha256": "5fda49b8be1ef5d1a511936df1138343c827b5e5181f97d898f34937057ef3e7",
-  "releaseNotesEn": "Yatra-year collection cycle with By Month view, trend chart, and overdue summary; Pending Dues tracking for Yatra & Kiruthigai with configurable amounts; improved in-app updater with download progress, GitHub Releases check, and Settings update check.",
-  "releaseNotesTa": "யாத்திரை ஆண்டு அடிப்படையிலான மாத வசூல், போக்கு வரைபடம் மற்றும் நிலுவைச் சுருக்கம்; யாத்திரை மற்றும் கிருத்திகை நிலுவைப் பட்டியலும் தொகை அமைப்பும்; பதிவிறக்க முன்னேற்றப் பட்டியுடன் மேம்படுத்தப்பட்ட செயலிப் புதுப்பிப்பு மற்றும் அமைப்புகளில் சரிபார்ப்பு."
+  "apkSha256": "e4f2b7aebd40502df217569060e69eaf831e23b905366bfe0e0d8d70f9eafa4d",
+  "releaseNotesEn": "Added admin Audit Log; Kiruthigai simplified to sponsorship calendar (no payment tracking); monthly collections now record collection date and payment mode (Cash/UPI).",
+  "releaseNotesTa": "நிர்வாக தணிக்கைப் பதிவு சேர்க்கப்பட்டது; கிருத்திகை ஆதரவாளர் நாட்காட்டியாக எளிமைப்படுத்தப்பட்டது; மாத வசூலில் வசூலித்த தேதியும் செலுத்திய முறையும் (ரொக்கம்/யுபிஐ) பதிவு செய்யப்படும்."
 }
