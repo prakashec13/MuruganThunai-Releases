@@ -2,9 +2,9 @@
   "type": "appRelease",
   "platform": "android",
   "latestVersion": "1.0.0",
-  "latestBuildNumber": 4,
+  "latestBuildNumber": 5,
   "minBuildNumber": 0,
-  "apkSha256": "e4f2b7aebd40502df217569060e69eaf831e23b905366bfe0e0d8d70f9eafa4d",
-  "releaseNotesEn": "Added admin Audit Log; Kiruthigai simplified to sponsorship calendar (no payment tracking); monthly collections now record collection date and payment mode (Cash/UPI).",
-  "releaseNotesTa": "நிர்வாக தணிக்கைப் பதிவு சேர்க்கப்பட்டது; கிருத்திகை ஆதரவாளர் நாட்காட்டியாக எளிமைப்படுத்தப்பட்டது; மாத வசூலில் வசூலித்த தேதியும் செலுத்திய முறையும் (ரொக்கம்/யுபிஐ) பதிவு செய்யப்படும்."
+  "apkSha256": "038a10879619f08c03a2fa1423892e376c8c9362769ba629f8e221c2790d9818",
+  "releaseNotesEn": "Simplified Edit Payment dialog with collection date & Cash/UPI editing (with payment picker & separate history sheet); compact Collection summary, collapsible trend chart, sticky search/filter toolbar, and 4-state status (Paid/Partial/Unpaid/Overdue).",
+  "releaseNotesTa": "எளிமைப்படுத்தப்பட்ட கட்டணத் திருத்த உரையாடல் (தேதி மற்றும் ரொக்கம்/யுபிஐ திருத்தம், தனி வரலாற்றுத் தாள்); சுருக்கமான வசூல் அட்டை, மடிக்கக்கூடிய வரைபடம், நிலையான தேடல்/வடிகட்டி பட்டை மற்றும் நான்கு நிலைகள் (செலுத்தியது/பகுதி/செலுத்தாதது/காலாவதி)."
 }
