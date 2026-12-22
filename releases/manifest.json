@@ -2,9 +2,9 @@
   "type": "appRelease",
   "platform": "android",
   "latestVersion": "1.0.0",
-  "latestBuildNumber": 6,
+  "latestBuildNumber": 7,
   "minBuildNumber": 0,
-  "apkSha256": "561e6379048a87f8619c1c9e0a9e3e3d8a28f586d0620c030590c542c175187b",
-  "releaseNotesEn": "Collections now opens in the full Feb-Jan table view with per-person totals by default. Admins can now add, edit, and delete Kiruthigai calendar dates and sponsoring devotees directly in the app, with full audit log tracking.",
-  "releaseNotesTa": "வசூல் பிரிவு இனி பிப்ரவரி-ஜனவரி முழு அட்டவணை மற்றும் நபர் மொத்தங்களுடன் இயல்புநிலையாகத் திறக்கும். நிர்வாகிகள் இனி கிருத்திகை தேதிகளையும் உபயதாரர்களையும் செயலியிலேயே சேர்க்கலாம், திருத்தலாம், நீக்கலாம்; இவை தணிக்கைப் பதிவிலும் பதிவாகும்."
+  "apkSha256": "298d9dcebc562eada1d0652b594e1e6e71c74ee64c17971423fdd68d6742b5d1",
+  "releaseNotesEn": "Added a compact Next Kiruthigai countdown card at the top of the Kiruthigai tab showing days remaining across all calendar years.",
+  "releaseNotesTa": "கிருத்திகை பிரிவின் மேலே அடுத்த கிருத்திகைக்கான நாட்கள் எண்ணிக்கையைக் காட்டும் சிறிய அட்டை சேர்க்கப்பட்டுள்ளது; இது அனைத்து ஆண்டுகளின் தேதிகளையும் பார்த்துக் காட்டும்."
 }
