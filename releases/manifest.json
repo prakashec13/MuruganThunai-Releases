@@ -2,9 +2,9 @@
   "type": "appRelease",
   "platform": "android",
   "latestVersion": "1.0.0",
-  "latestBuildNumber": 7,
+  "latestBuildNumber": 8,
   "minBuildNumber": 0,
-  "apkSha256": "298d9dcebc562eada1d0652b594e1e6e71c74ee64c17971423fdd68d6742b5d1",
-  "releaseNotesEn": "Added a compact Next Kiruthigai countdown card at the top of the Kiruthigai tab showing days remaining across all calendar years.",
-  "releaseNotesTa": "கிருத்திகை பிரிவின் மேலே அடுத்த கிருத்திகைக்கான நாட்கள் எண்ணிக்கையைக் காட்டும் சிறிய அட்டை சேர்க்கப்பட்டுள்ளது; இது அனைத்து ஆண்டுகளின் தேதிகளையும் பார்த்துக் காட்டும்."
+  "apkSha256": "5b7ba263701a7792d36b1a545af5a6b6cf3f0df29ca6a27ced8dfdcb6624eac1",
+  "releaseNotesEn": "Adding a Kiruthigai year now auto-populates all monthly Krithigai dates, Tamil month names, and weekdays (IST), with one-tap Auto-fill for empty years and an always-visible Next Kiruthigai countdown card.",
+  "releaseNotesTa": "புதிய கிருத்திகை ஆண்டைச் சேர்க்கும்போது மாத கிருத்திகை தேதிகள், தமிழ் மாதப் பெயர்கள் மற்றும் கிழமைகள் (IST) தானாக நிரப்பப்படும்; காலியான ஆண்டிற்கு ஒரு தட்டில் நிரப்பும் வசதியும் அடுத்த கிருத்திகை அட்டையும் எப்போதும் தெரியும்."
 }
