@@ -2,9 +2,9 @@
   "type": "appRelease",
   "platform": "android",
   "latestVersion": "1.0.0",
-  "latestBuildNumber": 5,
+  "latestBuildNumber": 6,
   "minBuildNumber": 0,
-  "apkSha256": "038a10879619f08c03a2fa1423892e376c8c9362769ba629f8e221c2790d9818",
-  "releaseNotesEn": "Simplified Edit Payment dialog with collection date & Cash/UPI editing (with payment picker & separate history sheet); compact Collection summary, collapsible trend chart, sticky search/filter toolbar, and 4-state status (Paid/Partial/Unpaid/Overdue).",
-  "releaseNotesTa": "எளிமைப்படுத்தப்பட்ட கட்டணத் திருத்த உரையாடல் (தேதி மற்றும் ரொக்கம்/யுபிஐ திருத்தம், தனி வரலாற்றுத் தாள்); சுருக்கமான வசூல் அட்டை, மடிக்கக்கூடிய வரைபடம், நிலையான தேடல்/வடிகட்டி பட்டை மற்றும் நான்கு நிலைகள் (செலுத்தியது/பகுதி/செலுத்தாதது/காலாவதி)."
+  "apkSha256": "561e6379048a87f8619c1c9e0a9e3e3d8a28f586d0620c030590c542c175187b",
+  "releaseNotesEn": "Collections now opens in the full Feb-Jan table view with per-person totals by default. Admins can now add, edit, and delete Kiruthigai calendar dates and sponsoring devotees directly in the app, with full audit log tracking.",
+  "releaseNotesTa": "வசூல் பிரிவு இனி பிப்ரவரி-ஜனவரி முழு அட்டவணை மற்றும் நபர் மொத்தங்களுடன் இயல்புநிலையாகத் திறக்கும். நிர்வாகிகள் இனி கிருத்திகை தேதிகளையும் உபயதாரர்களையும் செயலியிலேயே சேர்க்கலாம், திருத்தலாம், நீக்கலாம்; இவை தணிக்கைப் பதிவிலும் பதிவாகும்."
 }
