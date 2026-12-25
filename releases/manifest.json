@@ -2,9 +2,9 @@
   "type": "appRelease",
   "platform": "android",
   "latestVersion": "1.0.0",
-  "latestBuildNumber": 10,
+  "latestBuildNumber": 11,
   "minBuildNumber": 0,
-  "apkSha256": "0e2a548e330ed769bfddff6584c88d07754136139df41ba92dea33579ec6329a",
-  "releaseNotesEn": "Added Year Projections card on the Dashboard showing existing cash, projected collections, projected expenses (all previous years average + 10% buffer), and projected surplus/shortfall with full breakdown and admin assumption overrides.",
-  "releaseNotesTa": "முகப்புப் பக்கத்தில் இந்த ஆண்டின் நிதி கணிப்பு அட்டை சேர்க்கப்பட்டுள்ளது: கையிருப்புத் தொகை, கணித்த வசூல், முந்தைய ஆண்டுகளின் சராசரி + 10% அடிப்படையில் கணித்த செலவு மற்றும் உபரி/பற்றாக்குறை விவரங்களை அனைத்து உறுப்பினர்களும் பார்க்கலாம்; நிர்வாகிகள் அமைப்புகளை மாற்றலாம்."
+  "apkSha256": "8da5239dd80fa9348443a705ddea7067a9518634a8f0167e9428cbd195a21b6f",
+  "releaseNotesEn": "UI polish: improved Tamil typography, compact Dashboard & Projections, smoother Thanglish input, cleaner Yatra cards, sticky transaction headers, skeleton loaders, and grouped Settings.",
+  "releaseNotesTa": "வடிவமைப்பு மேம்பாடு: மேம்பட்ட தமிழ் எழுத்துரு, சுருக்கமான முகப்பு & நிதி கணிப்பு, எளிமையான தங்கிலீஷ் தட்டச்சு, தெளிவான யாத்திரை அட்டைகள், நிலைத்த அட்டவணை தலைப்பு, மற்றும் மேம்பட்ட அமைப்புகள்."
 }
